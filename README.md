@@ -171,3 +171,8 @@ This lab builds on my first one, which developed the RoBERTa-CNN architecture an
 dataset-parameter effects for authorship attribution on darknet forums (72.9 % accuracy over
 173 users, without a domain shift):
 [Authorship Attribution on Darknet Forum Data](https://github.com/felixhartkopf/darknet-authorship-attribution).
+
+## Licence
+
+MIT, see `LICENSE`. This covers the code only — the reports, slides and referenced
+datasets are not MIT-licensed.
